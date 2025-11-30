@@ -1,0 +1,2 @@
+/Users/wiradwisusanto/Library/Android/sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ar qc libbase-plugin.a "CMakeFiles/base-plugin.dir/DebugObject.c.o" "CMakeFiles/base-plugin.dir/BLog.c.o" "CMakeFiles/base-plugin.dir/BPending.c.o" "CMakeFiles/base-plugin.dir/BLog_syslog.c.o"
+/Users/wiradwisusanto/Library/Android/sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ranlib libbase-plugin.a

@@ -1,0 +1,2 @@
+/Users/wiradwisusanto/Library/Android/sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ar qc libflowextra.a CMakeFiles/flowextra.dir/PacketPassInactivityMonitor.c.o CMakeFiles/flowextra.dir/KeepaliveIO.c.o
+/Users/wiradwisusanto/Library/Android/sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ranlib libflowextra.a

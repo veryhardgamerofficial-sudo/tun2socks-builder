@@ -1,0 +1,2 @@
+/Users/wiradwisusanto/Library/Android/sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ar qc libtuntap.a CMakeFiles/tuntap.dir/BTap.c.o
+/Users/wiradwisusanto/Library/Android/sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ranlib libtuntap.a
